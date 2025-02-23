@@ -1,12 +1,15 @@
 Since this module is not official, so it is not in the official VRCFT module repository. But the installation won't get much more complicated.
 
-First try installing the module using a .zip archive:
+First try installing the module using a .zip archive.
+
+## Install module from .zip
 - [Install module from .zip](Install-.zip-archive)
 
 <br /><br />
 ## I don't want to install the module using the archive or I'm having trouble
 
 This method is more complicated, but some people prefer it because it is easier to control the number of modules enabled if you need multiple presets. For example, a VR helmet preset and a Desktop preset, in this case you just copy/delete the folders with the modules.
+
 - [Install Module to AppData](Install-Module-to-AppData)
 
 <br /><br />

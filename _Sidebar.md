@@ -13,4 +13,5 @@
 - [Configuring the module](Configuring-the-module)
 	- [Find the config folder and edit it](Edit-Config)
 	- [Reloading the configuration after editing](Reload-Config)
+	- [Auto Center Calibration](Calibrate-Center)
 - [Calibrate from the MeowFace app](Calibrate-From-the-MeowFace-App)

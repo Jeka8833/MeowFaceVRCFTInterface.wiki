@@ -6,7 +6,7 @@
 
 <br /><br />
 
-## Life Hack
+## Life Hack for Manual Connection
 
 You can shorten the list of IP addresses that need to be checked. When USB Tethering is enabled, additional IP addresses will appear in the VRCFT logs that need to be entered into MeowFace, IPs that remain the same you just ignore.
 

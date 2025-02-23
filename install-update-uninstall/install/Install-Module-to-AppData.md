@@ -1,4 +1,4 @@
-1. Download "module.zip" archive from [here](https://github.com/Jeka8833/MeowFaceVRCFTInterface/releases/latest)[[/images/install-update-uninstall/install/GitHubDownload.png]]<br /><br />
+1. Download "MeowFaceVRCFTInterface.zip" archive from [here](https://github.com/Jeka8833/MeowFaceVRCFTInterface/releases/latest)[[/images/install-update-uninstall/install/GitHubDownload.png]]<br /><br />
 2. [Open VRCFT Data folder](Open-VRCFT-Data-folder)
 3. Go to the `CustomLibs` folder or [create a folder](https://www.wikihow.com/Create-a-Folder-on-a-PC) if it does not exist.
 4. Create a folder with **any name** you understand, for example `MeowFace`.[[/images/install-update-uninstall/install/appdata/CreateFolder.png]]<br /><br />
@@ -10,6 +10,6 @@
 > [!NOTE]
 > In *step 2* you can try to open [another VRCFT](Open-VRCFT-Packages-Data-folder) folder if necessary.
 
-## It didn't work?
+## Are you having trouble installing the module?
 
 Try [resetting VRCFT](Reset-VRCFT)

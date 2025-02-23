@@ -11,4 +11,5 @@ To completely reset VRCFT, follow these steps in order:
 
 <br /><br />
 ## It didn't work?
+
 DM Jeka8833 in Discord or create an Issue on GitHub.
