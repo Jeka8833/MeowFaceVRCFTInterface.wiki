@@ -6,6 +6,7 @@ To remove the module in the standard way, follow these steps in order:
 5. Restart the VRCFT program.
 6. [Check to see if the module has been uninstalled.](Ensure-that-the-installation-is-correct)
 
-<br /><br />
+<br />
+
 ## It didn't work?
 See [Reset VRCFT](Reset-VRCFT)

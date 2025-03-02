@@ -9,7 +9,8 @@ To completely reset VRCFT, follow these steps in order:
 5. VRCFT may restart itself, if it doesn't, just manually restart the software.
 6. [Check to see if the module has been uninstalled.](Ensure-that-the-installation-is-correct)
 
-<br /><br />
+<br />
+
 ## It didn't work?
 
 DM Jeka8833 in Discord or create an Issue on GitHub.

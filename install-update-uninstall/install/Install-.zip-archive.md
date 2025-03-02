@@ -5,7 +5,8 @@
 5. Select the "MeowFaceVRCFTInterface.zip" file you downloaded at the 1-st step.
 6. [Check to see if the module has been installed.](Ensure-that-the-installation-is-correct)
 
-<br /><br />
+<br />
+
 ## Are you having trouble installing the module?
 
 See [Install Module to AppData](Install-Module-to-AppData).

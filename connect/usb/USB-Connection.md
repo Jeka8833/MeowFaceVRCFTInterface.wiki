@@ -4,7 +4,7 @@
 1. Create a local network between your computer and your phone as shown in [this article](https://www.geeksforgeeks.org/what-is-usb-tethering-and-how-to-enable-it/). Finding the USB Tethering setting may be different from what is shown in the video, google it if you can't find it using these instructions.
 2. Connect MeowFace to VRCFT as shown in [this article](Local-Network-Connection).
 
-<br /><br />
+<br />
 
 ## Life Hack for Manual Connection
 

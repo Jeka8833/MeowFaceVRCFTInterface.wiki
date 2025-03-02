@@ -32,12 +32,14 @@ Do everything in order the first time, from the second time you can skip some st
 10. Enter the port you saw in the console and click OK.<br />[[/images/connect/local/EditPort.jpg]]<br /><br />
 11. In VRCFT, you should see the following message: "`Android MeowFace app is connected successfully!`".  If there is no such message, then you need to choose **another IP** and try steps 8-11 again.<br />[[/images/connect/local/ConnectionSuccess.png]]<br /><br />
 
-<br /><br />
+<br />
+
 ## I couldn't establish a connection in 60 seconds, what should I do?
 1. Restart the VRCFT program.
 2. Continue entering IP addresses that you have not yet had time to check.
 
-<br /><br />
+<br />
+
 ## I've tried all the IPs and I can't get it to work
 
 Try [USB Connection](USB-Connection).

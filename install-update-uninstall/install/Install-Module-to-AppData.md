@@ -5,7 +5,7 @@
 5. [Unzip](https://www.youtube.com/watch?v=r9hpiyzOOTY) the archive you downloaded in *step 1* to the folder you created in *step 4*. It should look like the picture..[[/images/install-update-uninstall/install/appdata/Unzip.png]]<br /><br />
 6. [Check to see if the module has been installed.](Ensure-that-the-installation-is-correct)
 
-<br /><br />
+<br />
 
 > [!NOTE]
 > In *step 2* you can try to open [another VRCFT](Open-VRCFT-Packages-Data-folder) folder if necessary.

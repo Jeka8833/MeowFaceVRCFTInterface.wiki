@@ -7,6 +7,5 @@
 
 
 > [!NOTE]
-> 1. Negative `Weight` values will disable the parameter. 
-> 2. Always set the `Max` value to 1.
-> 3. The `cheekPuff` parameter can require a very large `Weight` value, for the author of the instruction the `Weight` value was about 10.
+> 1. Negative `Weight` field will disable the parameter. 
+> 2. The `cheekPuff` parameter can require a very large `Weight` value, for the author of the instruction the `Weight` value was about 10.
