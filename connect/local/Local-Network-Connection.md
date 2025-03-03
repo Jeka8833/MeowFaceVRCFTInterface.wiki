@@ -42,4 +42,5 @@ Do everything in order the first time, from the second time you can skip some st
 
 ## I've tried all the IPs and I can't get it to work
 
-Try [USB Connection](USB-Connection).
+You can try writing `255.255.255.255` in the IP field in MeowFace, although this is **not recommended** as it will send data from MeowFace to every device on your local network.
+If this doesn't work then you have a Firewall enabled that blocks packets, you will either have to figure out how to turn off the Firewall or use a [USB Connection](USB-Connection).
