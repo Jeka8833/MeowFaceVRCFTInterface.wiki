@@ -4,7 +4,7 @@ Ideally, the camera should be looking exactly at you and in Android MeowFace pre
 
 ## Experimental Optimizations Checkbox
 
-The author of the article can't give a definite answer whether it should be enabled or not, because from the source code of Android MeowFace we can see that it changes the timestamp of the packet a bit, which is bad. The author of the article recommends disabling it, but it may work better for you.
+You can enable this feature, although it may increase the load on your phone.
 
 # Parameters (Facial muscles)
 ## Match the name of the parameter with your face.
