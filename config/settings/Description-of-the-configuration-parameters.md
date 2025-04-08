@@ -21,6 +21,16 @@ The time after which it will be considered that MeowFace is disconnected or ther
 
 If the value is set to `true`, the module will log everything. But it can also create a very large log file. Can only be useful when trying to debug bugs in the module.
 <br /><br />
+### $.BypassOtherModulesBlock
+> Range: \[true | false\]
+
+Allows other modules to attempt to load. This will allow you to mix multiple modules. But the function may not work very well because of the order in which modules are loaded.
+<br /><br />
+### $.BypassOtherModulesBlockEyePriority
+> Range: \[true | false\]
+
+If $.BypassOtherModulesBlock is enabled and the module is loaded first. The $.BypassOtherModulesBlockEyePriority parameter selects how the module will present itself. If this parameter is enabled, the module presents itself as having support for eyes only, otherwise the module presents itself as having support for expression only.
+<br /><br />
 ### $.\*.IsEnabled
 > Range: \[true | false\]
 
